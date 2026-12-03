@@ -260,3 +260,4 @@ Beschrijf in een GitHub-issue:
 - Welke browser en welk apparaat je gebruikte.
 
 Deel geen wachtwoorden, API-sleutels of persoonlijke agendagegevens.
+google-site-verification: google0c718ee365c828b6.html
